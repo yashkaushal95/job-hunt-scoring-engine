@@ -1,0 +1,13 @@
+id,company,role,stage,link,score,your_call,referral_asked_on,referrer,application_email,applied_on,hm_note_on,last_follow_up_on,follow_ups,next,next_date,notes
+r01,Terrapulse Analytics,Strategy and BizOps Associate,lead,https://example.com/jobs/j01,84,8,,,,,,,,,,Posting j01
+r02,Northwind Advisory,"Consultant, Climate Strategy",lead,https://example.com/jobs/j09,81,7,2026-12-09,,,,,,,,,Searched for a contact on 9 Dec; Nandini is an alum I have not met
+r03,Meridian and Rowe,"Associate, Technology Strategy",preparing,https://example.com/jobs/j11,77,,2026-12-08,Farah Siddiqui,asha.verma@example.com,,,,,Apply after the referral,2026-12-10,Farah asked for CVs in her post
+r04,Voltway Mobility,Founder's Office Manager,applied,https://example.com/jobs/j03,74,,,,asha.verma@example.com,2026-12-08,2026-12-09,,0,,,
+r05,Kestrel Climate Foundation,Climate Finance Associate,applied,https://example.com/jobs/j40,72,,,,asha.verma@example.com,2026-12-10,,,0,,,
+r06,Gridharbor Energy,"Corporate Strategy Manager, Storage",applied,https://example.com/jobs/j07,63,,,,asha.verma@example.com,2026-11-20,2026-11-21,2026-11-28,2,Second follow-up sent,2026-12-05,
+r07,Carbonledger,Commercial Strategy Manager,lead,https://example.com/jobs/j06,70,,,,,,,,,,,Berlin; needs a permit
+r08,Monsoonmetric,No role posted yet,watch,,64,,,,,,,,,,,Funded; expanding in Southeast Asia
+r09,Civicstack Consulting,"Engagement Manager, Digital Public Infrastructure",interviewing,https://example.com/jobs/j32,76,,,,asha.verma@example.com,2026-11-30,2026-12-01,,0,Case round,2026-12-14,
+r10,Ledgerline Payments,"Strategy Analyst, Payments",dormant,https://example.com/jobs/j16,48,,,,,2026-10-20,,,2,,,No reply after two follow-ups
+r11,Aurelia Energie,"Strategy Consultant, Energy Transition",closed,https://example.com/jobs/j25,66,,,,,2026-11-05,,,,,,Rejected after the first round
+r12,Terrapulse Analytics,Product Strategy Manager,lead,https://example.com/jobs/terrapulse-psm,68,,,,,,,,,,,Second role at the same company

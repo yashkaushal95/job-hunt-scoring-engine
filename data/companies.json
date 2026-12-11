@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-11",
+  "note": "Fictional funded companies, to show the watch-list rubric. Round sizes are in US$ million.",
+  "companies": [
+    {
+      "id": "terrapulse",
+      "name": "Terrapulse Analytics",
+      "one_liner": "Climate risk analytics for lenders and insurers, built on satellite and weather data",
+      "sector": "Climate risk analytics",
+      "city": "New Delhi",
+      "round": "Series A",
+      "round_musd": 12,
+      "funded_on": "2026-11-24",
+      "hiring_notes": "Expanding into Southeast Asia and building a strategy and operations team",
+      "roles_posted": "Strategy and BizOps Associate"
+    },
+    {
+      "id": "voltway",
+      "name": "Voltway Mobility",
+      "one_liner": "Charging depots and financing for electric delivery fleets",
+      "sector": "EV charging and fleet electrification",
+      "city": "Gurugram",
+      "round": "Series B",
+      "round_musd": 30,
+      "funded_on": "2026-10-02",
+      "hiring_notes": "Launching depots in three new cities",
+      "roles_posted": "Founder's Office Manager"
+    },
+    {
+      "id": "brinevault",
+      "name": "Brinevault",
+      "one_liner": "Sensors and software that let textile mills recycle process water",
+      "sector": "Industrial water technology",
+      "city": "Bengaluru",
+      "round": "Series A",
+      "round_musd": 8,
+      "funded_on": "2026-12-01",
+      "hiring_notes": "Setting up a partnerships team for mill clusters",
+      "roles_posted": ""
+    },
+    {
+      "id": "quorvane",
+      "name": "Quorvane Energy",
+      "one_liner": "Software that schedules rooftop solar and storage for commercial buildings",
+      "sector": "Distributed energy software",
+      "city": "Noida",
+      "round": "Series A",
+      "round_musd": 15,
+      "funded_on": "2026-11-05",
+      "hiring_notes": "New partnerships programme with installers",
+      "roles_posted": "Partnerships Lead"
+    },
+    {
+      "id": "medivale",
+      "name": "Medivale Triage",
+      "one_liner": "Triage software for rural clinics",
+      "sector": "Healthcare software",
+      "city": "Mumbai",
+      "round": "Seed",
+      "round_musd": 3,
+      "funded_on": "2026-09-15",
+      "hiring_notes": "",
+      "roles_posted": ""
+    },
+    {
+      "id": "hearthnest",
+      "name": "Hearthnest",
+      "one_liner": "Kitchen appliances sold online",
+      "sector": "D2C consumer brand",
+      "city": "New Delhi",
+      "round": "Series B",
+      "round_musd": 25,
+      "funded_on": "2026-11-28",
+      "hiring_notes": "Growth marketing team",
+      "roles_posted": "Brand Manager"
+    },
+    {
+      "id": "tallyrook",
+      "name": "Tallyrook",
+      "one_liner": "Payments and working capital for small retailers",
+      "sector": "Fintech",
+      "city": "Bengaluru",
+      "round": "Series C",
+      "round_musd": 60,
+      "funded_on": "2026-07-20",
+      "hiring_notes": "Collections operations",
+      "roles_posted": "Strategy Manager"
+    },
+    {
+      "id": "kilnmere",
+      "name": "Kilnmere Carbon",
+      "one_liner": "Measurement software for low-carbon cement plants",
+      "sector": "Industrial decarbonisation software",
+      "city": "Pune",
+      "round": "Seed",
+      "round_musd": 4,
+      "funded_on": "2026-12-05",
+      "hiring_notes": "",
+      "roles_posted": ""
+    }
+  ]
+}

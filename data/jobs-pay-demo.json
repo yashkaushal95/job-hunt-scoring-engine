@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-12-11",
+  "note": "Fictional postings that state pay, to show the pay and permit checks. Not part of the labelled evaluation set.",
+  "jobs": [
+    {
+      "id": "p01",
+      "source_id": "terrapulse",
+      "company_name": "Terrapulse Analytics",
+      "role_title": "Strategy Manager",
+      "location": "New Delhi, India",
+      "posted_at": "2026-12-08",
+      "salary": {
+        "min": 1800000,
+        "max": 2200000,
+        "currency": "INR",
+        "period": "year"
+      },
+      "description": "Own the annual plan and the market expansion cases for our climate risk analytics business. 5-7 years in consulting or strategy. Hybrid in Delhi. English."
+    },
+    {
+      "id": "p02",
+      "source_id": "ledgerline",
+      "company_name": "Ledgerline Payments",
+      "role_title": "Strategy Associate",
+      "location": "Bengaluru, India",
+      "posted_at": "2026-12-07",
+      "salary": {
+        "min": 1200000,
+        "max": 1500000,
+        "currency": "INR",
+        "period": "year"
+      },
+      "description": "Support pricing and board materials for our merchant payments business. 2-4 years in consulting or analytics. Hybrid."
+    },
+    {
+      "id": "p03",
+      "source_id": "carbonledger",
+      "company_name": "Carbonledger",
+      "role_title": "Commercial Strategy Lead",
+      "location": "Berlin, Germany",
+      "posted_at": "2026-12-04",
+      "salary": {
+        "min": 70000,
+        "max": 85000,
+        "currency": "EUR",
+        "period": "year"
+      },
+      "description": "Own pricing and market entry for our MRV platform. 5-8 years in strategy consulting or commercial roles. Our working language is English. We sponsor visas. Hybrid in Berlin."
+    },
+    {
+      "id": "p04",
+      "source_id": "tidewater",
+      "company_name": "Tidewater Impact Capital",
+      "role_title": "Associate, Climate Finance",
+      "location": "Amsterdam, Netherlands",
+      "posted_at": "2026-12-02",
+      "salary": {
+        "min": 3000,
+        "max": 3500,
+        "currency": "EUR",
+        "period": "month"
+      },
+      "description": "Model blended finance structures for clean energy investments in emerging markets. 3-5 years in finance or consulting. English. Hybrid in Amsterdam."
+    },
+    {
+      "id": "p05",
+      "source_id": "gridharbor",
+      "company_name": "Gridharbor Energy",
+      "role_title": "Strategy Manager, Grid Services",
+      "location": "Gurugram, India",
+      "posted_at": "2026-12-09",
+      "description": "Build the business cases for grid services and storage. 5-8 years in strategy or consulting with energy exposure. Hybrid in Gurugram."
+    }
+  ]
+}

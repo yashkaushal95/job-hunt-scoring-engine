@@ -1,0 +1,206 @@
+{
+  "as_of": "2026-12-11",
+  "note": "Synthetic postings written for this demo. Every company here is fictional.",
+  "jobs": [
+    {
+      "id": "j01", "source_id": "terrapulse", "company_name": "Terrapulse Analytics", "role_title": "Strategy and BizOps Associate",
+      "location": "New Delhi, India", "department": "Strategy", "posted_at": "2026-12-06",
+      "description": "Terrapulse sells climate risk analytics to lenders and insurers. You will run the operating cadence for the leadership team, size new markets in Southeast Asia and turn customer data into pricing and expansion decisions. 3-5 years in consulting, strategy or business operations. Strong spreadsheet modelling and clear writing. Hybrid, two days a week in our Delhi office. Working language is English."
+    },
+    {
+      "id": "j02", "source_id": "terrapulse", "company_name": "Terrapulse Analytics", "role_title": "Business Development Representative",
+      "location": "Bengaluru, India", "department": "Sales", "posted_at": "2026-12-02",
+      "description": "Book meetings with risk teams at banks and insurers. You will own an outbound pipeline with a monthly quota and hand qualified opportunities to account executives. 1-2 years in B2B sales. Fluent English."
+    },
+    {
+      "id": "j03", "source_id": "voltway", "company_name": "Voltway Mobility", "role_title": "Founder's Office Manager",
+      "location": "Gurugram, India", "department": "CEO Office", "posted_at": "2026-12-01",
+      "description": "Voltway electrifies delivery fleets with charging depots and financing. Work directly with the founders on fundraising materials, unit economics of new depots, and cross-team projects that do not fit anywhere else. 4-6 years in strategy, consulting or a high-growth startup. Onsite, five days a week."
+    },
+    {
+      "id": "j04", "source_id": "voltway", "company_name": "Voltway Mobility", "role_title": "Senior Software Engineer, Charging Platform",
+      "location": "Bengaluru, India", "department": "Engineering", "posted_at": "2026-11-28",
+      "description": "Build the backend services that schedule charging across our depots. Go or TypeScript, event-driven systems, 5+ years of production engineering. Hybrid."
+    },
+    {
+      "id": "j05", "source_id": "carbonledger", "company_name": "Carbonledger", "role_title": "Product Analyst, MRV",
+      "location": "Berlin, Germany", "department": "Product", "posted_at": "2026-12-03",
+      "description": "Carbonledger builds measurement, reporting and verification software for carbon projects. Analyse how project developers use the product, define success metrics and work with engineers on the roadmap. 2-4 years in product analytics, SQL and dashboards. Fliessend Deutsch und sehr gutes Englisch erforderlich. Hybrid in Berlin."
+    },
+    {
+      "id": "j06", "source_id": "carbonledger", "company_name": "Carbonledger", "role_title": "Commercial Strategy Manager",
+      "location": "Berlin, Germany", "department": "Strategy", "posted_at": "2026-11-30",
+      "description": "Own pricing, packaging and market entry for our MRV platform as we expand beyond Europe. 5-7 years in strategy consulting or commercial roles at a software company. Our working language is English. We sponsor visas for this role. Hybrid in Berlin."
+    },
+    {
+      "id": "j07", "source_id": "gridharbor", "company_name": "Gridharbor Energy", "role_title": "Corporate Strategy Manager, Storage",
+      "location": "Mumbai, India", "department": "Corporate Strategy", "posted_at": "2026-12-04",
+      "description": "Shape our battery storage strategy across utility tenders and commercial customers. Build business cases, track policy, and brief the executive committee. 5-8 years in strategy or consulting with energy transition exposure. MBA from IIM, ISB or an IIT preferred. Office based in Mumbai."
+    },
+    {
+      "id": "j08", "source_id": "gridharbor", "company_name": "Gridharbor Energy", "role_title": "Executive Assistant to the CEO",
+      "location": "Mumbai, India", "department": "CEO Office", "posted_at": "2026-12-05",
+      "description": "Manage the CEO's calendar, travel and board meeting logistics. 3+ years supporting senior executives."
+    },
+    {
+      "id": "j09", "source_id": "northwind", "company_name": "Northwind Advisory", "role_title": "Consultant, Climate Strategy",
+      "location": "New Delhi, India", "department": "Sustainability Practice", "posted_at": "2026-12-07",
+      "description": "Help industrial clients build decarbonisation roadmaps and the business cases behind them. You will structure problems, model abatement costs and present to client leadership. 3-5 years in management consulting or corporate strategy. English. Hybrid."
+    },
+    {
+      "id": "j10", "source_id": "northwind", "company_name": "Northwind Advisory", "role_title": "Senior Manager, Sustainability Practice",
+      "location": "London, United Kingdom", "department": "Sustainability Practice", "posted_at": "2026-11-20",
+      "description": "Lead client engagements and grow the practice's net zero offering. 8-10 years in sustainability consulting, with business development targets. Hybrid in London."
+    },
+    {
+      "id": "j11", "source_id": "meridian-rowe", "company_name": "Meridian and Rowe", "role_title": "Associate, Technology Strategy",
+      "location": "Gurugram, India", "department": "Technology Practice", "posted_at": "2026-12-08",
+      "description": "Advise banks and insurers on data strategy, cloud migration and operating model design. Post-MBA associates with 2-4 years of prior experience in technology, analytics or consulting. Strong problem structuring and client communication. Hybrid."
+    },
+    {
+      "id": "j12", "source_id": "meridian-rowe", "company_name": "Meridian and Rowe", "role_title": "Legal Counsel",
+      "location": "Gurugram, India", "department": "Legal", "posted_at": "2026-12-01",
+      "description": "Draft and negotiate client contracts and advise on regulatory matters. Qualified lawyer with 4+ years of post-qualification experience."
+    },
+    {
+      "id": "j13", "source_id": "solstice", "company_name": "Solstice Climate Ventures", "role_title": "Investment Associate, Climate",
+      "location": "Berlin, Germany", "department": "Investment Team", "posted_at": "2026-12-02",
+      "description": "Source and diligence seed and Series A climate companies, write investment memos and support portfolio founders. 3-5 years in venture capital, consulting or an operating role at a startup. German is a plus. Hybrid in Berlin."
+    },
+    {
+      "id": "j14", "source_id": "solstice", "company_name": "Solstice Climate Ventures", "role_title": "Investment Intern",
+      "location": "Berlin, Germany", "department": "Investment Team", "posted_at": "2026-12-02",
+      "description": "Six-month internship supporting deal screening and market mapping. Students enrolled in a university programme."
+    },
+    {
+      "id": "j15", "source_id": "tidewater", "company_name": "Tidewater Impact Capital", "role_title": "Investment Manager, Climate Finance",
+      "location": "Amsterdam, Netherlands", "department": "Investments", "posted_at": "2026-11-18",
+      "description": "Structure blended finance and debt investments in clean energy across emerging markets. 5-7 years in impact investing, development finance or infrastructure finance. English. Hybrid in Amsterdam."
+    },
+    {
+      "id": "j16", "source_id": "ledgerline", "company_name": "Ledgerline Payments", "role_title": "Strategy Analyst, Payments",
+      "location": "Bengaluru, India", "department": "Strategy", "posted_at": "2026-12-03",
+      "description": "Support the strategy team on pricing, competitor tracking and board materials for our merchant payments business. 1-3 years in consulting, banking or analytics. Hybrid."
+    },
+    {
+      "id": "j17", "source_id": "ledgerline", "company_name": "Ledgerline Payments", "role_title": "Customer Success Manager",
+      "location": "Bengaluru, India", "department": "Customer Success", "posted_at": "2026-12-01",
+      "description": "Own onboarding and renewals for a book of mid-market merchants. 3+ years in customer success at a software company."
+    },
+    {
+      "id": "j18", "source_id": "brightcart", "company_name": "Brightcart", "role_title": "Product Manager, Seller Analytics",
+      "location": "Gurugram, India", "department": "Product", "posted_at": "2026-11-26",
+      "description": "Build the analytics products that sellers use to manage inventory, pricing and promotions. Define the roadmap, write requirements and work with data engineering. 4-6 years in product management or analytics. Hybrid."
+    },
+    {
+      "id": "j19", "source_id": "brightcart", "company_name": "Brightcart", "role_title": "Category Manager, Home Appliances",
+      "location": "Gurugram, India", "department": "Category", "posted_at": "2026-11-29",
+      "description": "Grow the home appliances category: vendor negotiations, assortment and promotions. 4+ years in category management or retail buying."
+    },
+    {
+      "id": "j20", "source_id": "hollowell", "company_name": "Hollowell Labs", "role_title": "Strategy and Operations Lead",
+      "location": "San Francisco, CA", "department": "Strategy and Operations", "posted_at": "2026-12-05",
+      "description": "Run planning and operating reviews for an enterprise software company. 5-7 years in strategy, consulting or business operations. Onsite in San Francisco four days a week."
+    },
+    {
+      "id": "j21", "source_id": "hollowell", "company_name": "Hollowell Labs", "role_title": "Product Operations Manager",
+      "location": "Remote, India", "department": "Product", "posted_at": "2026-12-04",
+      "description": "Keep the product organisation running: launch processes, feedback loops from customers, and the metrics behind roadmap decisions. 3-5 years in product operations, consulting or analytics. Fully remote within India. English."
+    },
+    {
+      "id": "j22", "source_id": "kestrel", "company_name": "Kestrel Climate Foundation", "role_title": "Program Manager, Clean Energy Finance",
+      "location": "New Delhi, India", "department": "Programmes", "posted_at": "2026-11-24",
+      "description": "Manage grants that unlock clean energy finance for small businesses, working with banks, state agencies and partner NGOs. Track outcomes and report to the board. 5-7 years in climate finance, development programmes or consulting. Hybrid in Delhi."
+    },
+    {
+      "id": "j23", "source_id": "kestrel", "company_name": "Kestrel Climate Foundation", "role_title": "Accountant",
+      "location": "New Delhi, India", "department": "Finance", "posted_at": "2026-11-27",
+      "description": "Maintain books, grant accounting and statutory filings. Chartered accountant with 3+ years of experience."
+    },
+    {
+      "id": "j24", "source_id": "aurelia", "company_name": "Aurelia Energie", "role_title": "Analyste strategie",
+      "location": "Paris, France", "department": "Strategie", "posted_at": "2026-12-01",
+      "description": "Vous participez a l'elaboration du plan strategique et aux etudes de marche du groupe. 2 a 4 ans d'experience en conseil ou en strategie. Maitrise du francais et de l'anglais. Poste base a Paris."
+    },
+    {
+      "id": "j25", "source_id": "aurelia", "company_name": "Aurelia Energie", "role_title": "Strategy Consultant, Energy Transition",
+      "location": "Paris, France", "department": "Internal Consulting", "posted_at": "2026-11-25",
+      "description": "Join our English-speaking internal consulting team working on renewable power and grid strategy across Europe. 3-5 years in strategy consulting. French is a plus. Hybrid in Paris."
+    },
+    {
+      "id": "j26", "source_id": "dunewell", "company_name": "Dunewell Utilities", "role_title": "Manager, Strategy and Transformation",
+      "location": "Dubai, UAE", "department": "Strategy", "posted_at": "2026-11-23",
+      "description": "Drive the utility's transformation programme: digital metering, customer service redesign and capital planning. 6-8 years in consulting or utility strategy. English. Onsite in Dubai."
+    },
+    {
+      "id": "j27", "source_id": "dunewell", "company_name": "Dunewell Utilities", "role_title": "Field Operations Supervisor",
+      "location": "Abu Dhabi, UAE", "department": "Operations", "posted_at": "2026-11-22",
+      "description": "Supervise maintenance crews across water network sites. Engineering diploma and 5+ years in field operations."
+    },
+    {
+      "id": "j28", "source_id": "pinegate", "company_name": "Pinegate Infrastructure Partners", "role_title": "Associate, Infrastructure Investments",
+      "location": "London, United Kingdom", "department": "Investments", "posted_at": "2026-12-03",
+      "description": "Model and diligence investments in energy transition infrastructure. 3-5 years in project finance or investment banking. Candidates must have existing right to work in the UK; we cannot sponsor visas."
+    },
+    {
+      "id": "j29", "source_id": "pinegate", "company_name": "Pinegate Infrastructure Partners", "role_title": "Analyst, Sustainable Finance",
+      "location": "Mumbai, India", "department": "India Office", "posted_at": "2026-12-06",
+      "description": "Support the India team on sustainable finance and infrastructure transactions: market research, models and investment committee papers. 2-4 years in finance, consulting or infrastructure. Hybrid in Mumbai."
+    },
+    {
+      "id": "j30", "source_id": "monsoonmetric", "company_name": "Monsoonmetric", "role_title": "Partnerships Lead, Southeast Asia",
+      "location": "Jakarta, Indonesia", "department": "Partnerships", "posted_at": "2026-11-21",
+      "description": "Build partnerships with water agencies and agribusinesses for our MRV programmes in rice farming. 4-6 years in partnerships, development programmes or consulting. Bahasa Indonesia preferred. Hybrid in Jakarta."
+    },
+    {
+      "id": "j31", "source_id": "monsoonmetric", "company_name": "Monsoonmetric", "role_title": "Research Scientist, Remote Sensing",
+      "location": "Jakarta, Indonesia", "department": "Science", "posted_at": "2026-11-19",
+      "description": "Develop methods to estimate methane emissions from satellite data. PhD in remote sensing or a related field."
+    },
+    {
+      "id": "j32", "source_id": "civicstack", "company_name": "Civicstack Consulting", "role_title": "Engagement Manager, Digital Public Infrastructure",
+      "location": "New Delhi, India", "department": "Public Sector", "posted_at": "2026-12-02",
+      "description": "Lead teams advising state governments on digital public infrastructure and data governance. 6-8 years in consulting or government technology. Hybrid in Delhi."
+    },
+    {
+      "id": "j33", "source_id": "civicstack", "company_name": "Civicstack Consulting", "role_title": "Associate Consultant",
+      "location": "New Delhi, India", "department": "Public Sector", "posted_at": "2026-12-02",
+      "description": "Entry-level role supporting research and project management on government technology programmes. 0-1 years of experience. Hybrid."
+    },
+    {
+      "id": "j34", "source_id": "terrapulse", "company_name": "Terrapulse Analytics", "role_title": "Head of Strategy",
+      "location": "New Delhi, India", "department": "Strategy", "posted_at": "2026-11-30",
+      "description": "Own company strategy and the board agenda. 12+ years in strategy, with at least five leading teams."
+    },
+    {
+      "id": "j35", "source_id": "gridharbor", "company_name": "Gridharbor Energy", "role_title": "Senior Analyst, Commercial Analytics",
+      "location": "Gurugram, India", "department": "Commercial", "posted_at": "2026-12-05",
+      "description": "Build the analytics behind power trading and storage dispatch decisions. SQL, Python and clear communication with traders. 3-5 years in analytics or commercial roles. Hybrid."
+    },
+    {
+      "id": "j36", "source_id": "northwind", "company_name": "Northwind Advisory", "role_title": "Climate Strategy Consultant",
+      "location": "New Delhi, India", "department": "Sustainability Practice", "posted_at": "2026-09-07",
+      "description": "Support decarbonisation strategy engagements for cement and steel clients. 3-5 years in consulting. Hybrid."
+    },
+    {
+      "id": "j37", "source_id": "carbonledger", "company_name": "Carbonledger", "role_title": "Chief of Staff to the CEO",
+      "location": "Berlin, Germany", "department": "CEO Office", "posted_at": "2026-12-04",
+      "description": "Work with the CEO on company planning, board preparation and the projects that cut across teams. 6-9 years in consulting, strategy or a startup operating role. English is our working language. Onsite in Berlin."
+    },
+    {
+      "id": "j38", "source_id": "voltway", "company_name": "Voltway Mobility", "role_title": "Operations Manager, Charging Network",
+      "location": "Gurugram, India", "department": "Operations", "posted_at": "2026-11-27",
+      "description": "Run uptime, vendor management and site performance across our charging depots in Delhi NCR. 4-6 years in operations. Onsite."
+    },
+    {
+      "id": "j39", "source_id": "hollowell", "company_name": "Hollowell Labs", "role_title": "Solutions Consultant",
+      "location": "Remote, United States", "department": "Sales", "posted_at": "2026-12-01",
+      "description": "Run product demos and technical discovery with prospects alongside account executives. Pre-sales experience with enterprise software, 3+ years."
+    },
+    {
+      "id": "j40", "source_id": "kestrel", "company_name": "Kestrel Climate Foundation", "role_title": "Climate Finance Associate",
+      "location": "Mumbai, India", "department": "Climate Finance", "posted_at": "2026-12-07",
+      "description": "Design blended finance structures with banks and investors for clean energy and adaptation projects. Financial modelling, partner meetings and investment notes. 2-4 years in climate finance, consulting or investment. Hybrid."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "id": "climate-seed-india-sea",
+  "name": "Climate seed fund thesis: India and Southeast Asia",
+  "description": "Demo thesis for a seed-stage climate fund: software- or data-led companies that sell to businesses or institutions, raising $0.5M to $4M, headquartered in India or Southeast Asia.",
+  "text_fields": [
+    "one_liner",
+    "description",
+    "sector",
+    "business_model",
+    "traction"
+  ],
+  "criteria": [
+    {
+      "id": "geography",
+      "label": "Headquartered in India or Southeast Asia",
+      "fields": [
+        "hq"
+      ],
+      "any": [
+        "india",
+        "indonesia",
+        "vietnam",
+        "singapore",
+        "philippines",
+        "thailand",
+        "malaysia"
+      ],
+      "required": true,
+      "points": 10
+    },
+    {
+      "id": "stage",
+      "label": "Pre-seed or seed round",
+      "fields": [
+        "stage"
+      ],
+      "any": [
+        "pre seed",
+        "seed"
+      ],
+      "required": true,
+      "points": 10
+    },
+    {
+      "id": "sector",
+      "label": "Thesis sector",
+      "any": [
+        "grid",
+        "battery",
+        "batteries",
+        "storage",
+        "ev",
+        "electric vehicle",
+        "charging",
+        "carbon removal",
+        "carbon accounting",
+        "mrv",
+        "industrial heat",
+        "decarbonisation",
+        "decarbonization",
+        "climate risk",
+        "energy efficiency",
+        "methane",
+        "solar"
+      ],
+      "points": 25
+    },
+    {
+      "id": "software",
+      "label": "Software- or data-led",
+      "any": [
+        "software",
+        "saas",
+        "platform",
+        "data",
+        "analytics",
+        "machine learning",
+        "monitoring"
+      ],
+      "points": 15
+    },
+    {
+      "id": "b2b",
+      "label": "Sells to businesses or institutions",
+      "any": [
+        "utilities",
+        "utility",
+        "discoms",
+        "manufacturers",
+        "exporters",
+        "enterprises",
+        "fleets",
+        "logistics companies",
+        "lenders",
+        "banks",
+        "insurers",
+        "agribusinesses",
+        "municipalities",
+        "b2b"
+      ],
+      "points": 10
+    },
+    {
+      "id": "measured",
+      "label": "Impact is measured",
+      "any": [
+        "tonnes",
+        "tco2e",
+        "mwh",
+        "verified",
+        "mrv"
+      ],
+      "points": 10
+    },
+    {
+      "id": "traction",
+      "label": "Paying customers or paid pilots",
+      "any": [
+        "paid pilot",
+        "paid pilots",
+        "paying customers",
+        "revenue",
+        "contracts",
+        "arr"
+      ],
+      "points": 10
+    },
+    {
+      "id": "capex",
+      "label": "Capital-heavy build",
+      "any": [
+        "gigafactory",
+        "manufacturing plant",
+        "capital intensive",
+        "own and operate"
+      ],
+      "points": -15
+    },
+    {
+      "id": "out_of_scope",
+      "label": "Outside the thesis",
+      "any": [
+        "crypto",
+        "token",
+        "tokens",
+        "tokenised",
+        "tokenized",
+        "nft",
+        "consumer social",
+        "gaming",
+        "coal"
+      ],
+      "exclude": true
+    }
+  ],
+  "bands": [
+    {
+      "id": "round_size",
+      "label": "Round size ($M)",
+      "field": "round_usd_m",
+      "ranges": [
+        {
+          "max": 0.5,
+          "points": 0,
+          "note": "below the ticket range"
+        },
+        {
+          "min": 0.5,
+          "max": 4,
+          "points": 10,
+          "note": "fits a $0.5M to $4M round"
+        },
+        {
+          "min": 4,
+          "points": -10,
+          "note": "larger than the fund leads"
+        }
+      ]
+    }
+  ],
+  "routing": {
+    "advance_at": 75,
+    "review_at": 50
+  }
+}

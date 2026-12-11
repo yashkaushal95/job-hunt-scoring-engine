@@ -1,0 +1,444 @@
+{
+  "id": "delhi-strategy",
+  "name": "Delhi: climate and technology strategy",
+  "description": "Example persona. A passport holder from India, based in New Delhi, with consulting and data strategy experience, looking for strategy, business operations, climate finance and product analytics roles. Works in English and Hindi.",
+  "passport_country": "India",
+  "current_location": "New Delhi, India",
+  "experience": {
+    "years": 7,
+    "stretch_up_years": 2,
+    "junior_gap_years": 2,
+    "too_junior_gap_years": 4
+  },
+  "known_languages": [
+    {
+      "language": "English",
+      "level": "Fluent",
+      "work_proficiency": true
+    },
+    {
+      "language": "Hindi",
+      "level": "Native",
+      "work_proficiency": true
+    }
+  ],
+  "preferred_locations": [
+    "New Delhi",
+    "Delhi",
+    "Gurugram",
+    "Noida",
+    "India",
+    "Remote"
+  ],
+  "acceptable_locations": [
+    "Mumbai",
+    "Bengaluru",
+    "Dubai",
+    "UAE",
+    "Berlin",
+    "Amsterdam",
+    "Paris"
+  ],
+  "avoid_locations": [],
+  "target_tracks": [
+    "Climate Strategy / Consulting",
+    "Climate Startup Strategy / BizOps",
+    "Climate VC / Investment",
+    "Product / Commercial Analytics",
+    "Tech/Cyber/Data Consulting",
+    "Infrastructure / Sustainable Finance",
+    "DFI / Impact / Climate Finance"
+  ],
+  "primary_tracks": [
+    "Climate Strategy / Consulting",
+    "Climate Startup Strategy / BizOps"
+  ],
+  "preferred_functions": [
+    "strategy",
+    "business operations",
+    "founder's office",
+    "chief of staff",
+    "climate finance",
+    "investment"
+  ],
+  "adjacent_functions": [
+    "product",
+    "program manager",
+    "partnerships",
+    "analytics",
+    "transformation"
+  ],
+  "excluded_functions": [
+    "sales",
+    "business development representative",
+    "legal",
+    "accountant",
+    "executive assistant",
+    "recruiter"
+  ],
+  "too_junior_titles": [
+    "intern",
+    "internship",
+    "working student",
+    "graduate trainee"
+  ],
+  "too_senior_titles": [
+    "vp",
+    "vice president",
+    "director",
+    "head of",
+    "partner",
+    "principal",
+    "chief executive",
+    "chief operating",
+    "chief strategy",
+    "chief financial"
+  ],
+  "preferred_sectors": [
+    "climate",
+    "climate tech",
+    "climate risk",
+    "energy transition",
+    "decarbonisation",
+    "decarbonization",
+    "renewable",
+    "clean energy",
+    "grid",
+    "storage",
+    "carbon",
+    "mrv",
+    "mobility",
+    "climate finance",
+    "sustainable finance",
+    "blended finance",
+    "infrastructure",
+    "net zero",
+    "digital public infrastructure"
+  ],
+  "excluded_sectors": [
+    "gambling",
+    "tobacco",
+    "d2c",
+    "consumer brand"
+  ],
+  "target_company_types": [
+    "Startup",
+    "Consultancy",
+    "VC Fund",
+    "DFI",
+    "Foundation"
+  ],
+  "pedigree_signals": [
+    "iit",
+    "iim",
+    "isb",
+    "tier 1 institute",
+    "tier-1 institute",
+    "premier institute",
+    "top tier institute",
+    "top-tier institute"
+  ],
+  "immigration_rules": {
+    "no_penalty_countries": [
+      "India"
+    ],
+    "no_penalty_score": 12,
+    "remote_from_current_location_allowed": true,
+    "remote_favorable_locations": [
+      "India",
+      "Remote"
+    ],
+    "avoid_onsite_countries": [
+      "US"
+    ],
+    "country_rules": [
+      {
+        "name": "United States",
+        "match": [
+          "united states",
+          "usa",
+          "us",
+          "san francisco",
+          "new york",
+          "denver"
+        ],
+        "add_office_flag": true,
+        "outcome": {
+          "indicator": "Red",
+          "score": -25,
+          "reason": "US role. High work authorization friction for a {passport} passport holder unless the employer sponsors.",
+          "flags": [
+            "us_work_authorization_risk"
+          ]
+        },
+        "if_remote": {
+          "indicator": "Amber-Red",
+          "score": -18,
+          "reason": "US remote role. Employment usually needs US work authorization.",
+          "flags": [
+            "us_work_authorization_risk"
+          ]
+        }
+      },
+      {
+        "name": "United Kingdom",
+        "match": [
+          "united kingdom",
+          "uk",
+          "london",
+          "england",
+          "scotland"
+        ],
+        "outcome": {
+          "indicator": "Amber-Red",
+          "score": -15,
+          "reason": "UK role. Sponsorship not confirmed; immigration friction likely for a {passport} passport holder.",
+          "flags": [
+            "uk_sponsorship_uncertain"
+          ]
+        }
+      },
+      {
+        "name": "Indonesia",
+        "match": [
+          "indonesia",
+          "jakarta"
+        ],
+        "outcome": {
+          "indicator": "Amber-Red",
+          "score": -15,
+          "reason": "Indonesia role. Local sponsorship feasibility is unclear.",
+          "flags": [
+            "local_sponsorship_uncertain"
+          ]
+        }
+      },
+      {
+        "name": "Germany",
+        "match": [
+          "germany",
+          "berlin",
+          "munich",
+          "hamburg",
+          "dusseldorf"
+        ],
+        "outcome": {
+          "indicator": "Amber-Green",
+          "score": 3,
+          "reason": "Germany role. A skilled-worker route may be plausible if the role is English-friendly and the employer sponsors.",
+          "flags": [
+            "sponsorship_uncertain"
+          ]
+        },
+        "if_language_risk": {
+          "indicator": "Amber-Red",
+          "score": -15,
+          "reason": "Germany role with a local-language requirement; language and immigration friction are high.",
+          "flags": [
+            "language_and_immigration_friction"
+          ]
+        }
+      },
+      {
+        "name": "France",
+        "match": [
+          "france",
+          "paris"
+        ],
+        "outcome": {
+          "indicator": "Amber",
+          "score": -3,
+          "reason": "France role. Sponsorship and local work authorization need manual confirmation.",
+          "flags": [
+            "sponsorship_uncertain"
+          ]
+        },
+        "if_language_risk": {
+          "indicator": "Amber-Red",
+          "score": -15,
+          "reason": "France role with a local-language requirement; immigration and language friction are high.",
+          "flags": [
+            "language_and_immigration_friction"
+          ]
+        }
+      },
+      {
+        "name": "Netherlands",
+        "match": [
+          "netherlands",
+          "amsterdam"
+        ],
+        "outcome": {
+          "indicator": "Amber",
+          "score": -3,
+          "reason": "Netherlands role. Sponsorship or highly skilled migrant eligibility needs confirmation.",
+          "flags": [
+            "sponsorship_uncertain"
+          ]
+        }
+      },
+      {
+        "name": "Gulf",
+        "match": [
+          "uae",
+          "dubai",
+          "abu dhabi",
+          "saudi arabia",
+          "riyadh",
+          "qatar",
+          "doha"
+        ],
+        "outcome": {
+          "indicator": "Amber-Green",
+          "score": 3,
+          "reason": "Gulf role. Employer-sponsored work permits are common but need confirmation.",
+          "flags": [
+            "sponsorship_uncertain"
+          ]
+        }
+      },
+      {
+        "name": "Remote, location not stated",
+        "match": [
+          "remote"
+        ],
+        "outcome": {
+          "indicator": "Unknown",
+          "score": -3,
+          "reason": "Remote role. Eligible work location is not explicit.",
+          "flags": [
+            "remote_eligibility_unknown"
+          ]
+        }
+      },
+      {
+        "name": "Other Europe",
+        "match": [
+          "europe",
+          "eu",
+          "denmark",
+          "copenhagen",
+          "spain",
+          "madrid",
+          "poland",
+          "warsaw"
+        ],
+        "outcome": {
+          "indicator": "Amber",
+          "score": -3,
+          "reason": "Europe role. Country-specific sponsorship needs manual confirmation.",
+          "flags": [
+            "sponsorship_uncertain"
+          ]
+        }
+      }
+    ]
+  },
+  "scoring_weights": {
+    "primary_track_bonus": 24,
+    "secondary_track_bonus": 16,
+    "target_function_bonus": 25,
+    "adjacent_function_bonus": 12,
+    "preferred_function_bonus": 4,
+    "excluded_function_penalty": -30,
+    "preferred_sector_bonus": 12,
+    "preferred_location_bonus": 6,
+    "acceptable_location_bonus": 4,
+    "target_company_type_bonus": 5,
+    "high_priority_source_bonus": 4,
+    "english_friendly_bonus": 4,
+    "hard_language_penalty": -25,
+    "avoid_location_penalty": -12
+  },
+  "secondary_sectors": [
+    "ai",
+    "artificial intelligence",
+    "machine learning",
+    "data",
+    "analytics",
+    "software",
+    "saas",
+    "fintech",
+    "payments"
+  ],
+  "move_later_to": [
+    "Germany",
+    "Netherlands",
+    "France",
+    "United Kingdom"
+  ],
+  "pay": {
+    "currency": "INR",
+    "period": "year",
+    "walk_away": 2000000,
+    "target": 2800000,
+    "note": "Example figures for this persona. Set your own walk-away and target before the first call."
+  },
+  "permits": [
+    {
+      "name": "Germany",
+      "match": [
+        "germany",
+        "berlin",
+        "munich",
+        "hamburg"
+      ],
+      "route": "EU Blue Card",
+      "salary_floor": 50000,
+      "currency": "EUR",
+      "period": "year",
+      "note": "Example value, not the current threshold. Look it up on the official site and record the date you checked in verified_on."
+    },
+    {
+      "name": "Netherlands",
+      "match": [
+        "netherlands",
+        "amsterdam",
+        "rotterdam"
+      ],
+      "route": "highly skilled migrant permit",
+      "salary_floor": 5000,
+      "currency": "EUR",
+      "period": "month",
+      "sponsor_list_required": true,
+      "note": "Example value, not the current threshold. Look it up on the official site and record the date you checked in verified_on."
+    },
+    {
+      "name": "United Kingdom",
+      "match": [
+        "united kingdom",
+        "uk",
+        "london"
+      ],
+      "route": "skilled worker visa",
+      "salary_floor": 40000,
+      "currency": "GBP",
+      "period": "year",
+      "sponsor_list_required": true,
+      "note": "Example value, not the current threshold. Look it up on the official site and record the date you checked in verified_on."
+    },
+    {
+      "name": "UAE",
+      "match": [
+        "uae",
+        "dubai",
+        "abu dhabi"
+      ],
+      "route": "employer-sponsored work permit",
+      "note": "The employer arranges the permit; confirm it before the final round."
+    }
+  ],
+  "outreach": {
+    "first_name": "Asha",
+    "full_name": "Asha Verma",
+    "blurb": "Asha Verma: seven years in strategy consulting and in data strategy at an energy company, with an MBA. Looking at strategy and business operations roles in climate and energy, based in New Delhi.",
+    "proof_point": "At the energy company I set up the monthly operating review for the leadership team"
+  },
+  "preferred_stages": [
+    "series a",
+    "series b",
+    "growth"
+  ],
+  "avoid_stages": [],
+  "avoid_company_types": []
+}

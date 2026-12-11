@@ -1,0 +1,142 @@
+{
+  "id": "opportunity-with-company",
+  "name": "Opportunity score, with company stage and type",
+  "description": "The default score with a company component: 10 points for a company at a stage and of a type you prefer, taken from your call and freshness.",
+  "variants": {
+    "home": {
+      "label": "Role in your home market",
+      "weights": {
+        "function": 25,
+        "seniority": 15,
+        "sector": 15,
+        "your_call": 10,
+        "location": 10,
+        "warm_path": 10,
+        "freshness": 5,
+        "company": 10
+      }
+    },
+    "global_employer": {
+      "label": "Foreign company, role in your home market",
+      "weights": {
+        "function": 20,
+        "seniority": 10,
+        "sector": 15,
+        "your_call": 5,
+        "bridge": 15,
+        "location": 10,
+        "warm_path": 10,
+        "freshness": 5,
+        "company": 10
+      }
+    },
+    "abroad": {
+      "label": "Role abroad, needs a work permit",
+      "weights": {
+        "function": 25,
+        "seniority": 15,
+        "sector": 15,
+        "your_call": 10,
+        "location": 10,
+        "warm_path": 10,
+        "freshness": 5,
+        "company": 10
+      }
+    }
+  },
+  "fractions": {
+    "function": {
+      "preferred": 1,
+      "adjacent": 0.6,
+      "neutral": 0.3,
+      "excluded": 0
+    },
+    "off_function_cap": 0.2,
+    "seniority": {
+      "target_seniority": 1,
+      "junior_but_possible": 0.6,
+      "senior_but_possible": 0.6,
+      "too_junior": 0.2,
+      "deep_specialist": 0.2,
+      "too_senior": 0,
+      "executive_level": 0,
+      "internship_low_value": 0
+    },
+    "seniority_unknown": 0.5,
+    "sector": {
+      "first_choice": 1,
+      "second_choice": 0.8,
+      "other": 0.4
+    },
+    "location": {
+      "preferred": 1,
+      "acceptable": 0.7,
+      "other": 0.4,
+      "avoid": 0
+    },
+    "location_abroad": {
+      "Green": 0.7,
+      "Amber-Green": 0.6,
+      "Amber": 0.5,
+      "Amber-Red": 0.3,
+      "Red": 0,
+      "Unknown": 0.3
+    },
+    "bridge": {
+      "local_entity_global_scope": 1,
+      "local_entity_move_later": 0.8,
+      "local_entity_other": 0.67,
+      "employer_of_record": 0.4,
+      "contractor": 0.4,
+      "unknown": 0.27
+    },
+    "warm_path": {
+      "referrer": 1,
+      "poster": 1,
+      "hiring_team": 0.8,
+      "former_colleague": 0.7,
+      "friend": 0.5,
+      "alum": 0.5,
+      "second_degree": 0.3,
+      "recruiter": 0.3
+    },
+    "freshness": {
+      "bands": [
+        {
+          "max_days": 7,
+          "fraction": 1
+        },
+        {
+          "max_days": 30,
+          "fraction": 0.6
+        }
+      ],
+      "older_or_undated": 0.3
+    },
+    "your_call_default": 0.5,
+    "company": {
+      "preferred_stage": 1,
+      "stage_unknown": 0.5,
+      "other_stage": 0.2,
+      "target_type": 1,
+      "other_type": 0.3
+    }
+  },
+  "thresholds": {
+    "shortlist": 55
+  },
+  "bands": [
+    {
+      "min": 75,
+      "label": "high"
+    },
+    {
+      "min": 60,
+      "label": "medium"
+    },
+    {
+      "min": 0,
+      "label": "low"
+    }
+  ]
+}

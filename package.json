@@ -1,0 +1,32 @@
+{
+  "name": "job-hunt-scoring-engine",
+  "version": "2.0.0",
+  "description": "Explainable, config-driven job search: routes and scores postings, checks pay and work permits, plans each application's next step and drafts outreach. Runs locally.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "tsx src/cli.ts queue --profile profiles/delhi-strategy.json --contacts examples/contacts.json --calls examples/calls.json",
+    "demo:berlin": "tsx src/cli.ts queue --profile profiles/berlin-product.json",
+    "demo:engineering": "tsx src/cli.ts queue --profile profiles/bengaluru-engineering.json --jobs data/jobs-engineering.json",
+    "demo:pay": "tsx src/cli.ts queue --profile profiles/delhi-strategy.json --jobs data/jobs-pay-demo.json",
+    "explain": "tsx src/cli.ts explain",
+    "pipeline": "tsx src/cli.ts pipeline --today 2026-12-11",
+    "outreach": "tsx src/cli.ts outreach",
+    "check": "tsx src/cli.ts check",
+    "watch": "tsx src/cli.ts watch",
+    "deals": "tsx src/cli.ts deals --rubric deals/climate-seed-thesis.json --deals deals/startups.json",
+    "eval": "tsx src/cli.ts eval --profile profiles/delhi-strategy.json --labels eval/labels.csv",
+    "fetch": "tsx src/cli.ts fetch",
+    "test": "node --import tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

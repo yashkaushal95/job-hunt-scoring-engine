@@ -1,0 +1,9 @@
+[
+  {"name": "Kabir Mehta", "company": "Terrapulse Analytics", "relation": "former_colleague", "role": "Product Lead", "channel": "LinkedIn", "context": "we worked together at Fernhill Advisory"},
+  {"name": "Nandini Rao", "company": "Northwind Advisory", "relation": "alum", "role": "Manager, Climate Strategy", "channel": "LinkedIn", "context": "we both studied at Lakeside Business School"},
+  {"name": "Vikram Sethi", "company": "Voltway Mobility", "relation": "friend", "role": "Head of Operations", "channel": "WhatsApp", "context": "we met at a clean mobility meetup in Gurugram"},
+  {"name": "Meera Pillai", "company": "Kestrel Climate Foundation", "relation": "hiring_team", "role": "Programme Lead", "channel": "LinkedIn", "context": "I heard you speak at the clean energy finance forum"},
+  {"name": "Daniel Weber", "company": "Carbonledger", "relation": "second_degree", "role": "Head of Commercial", "channel": "LinkedIn", "context": "we share two connections in the climate fund world"},
+  {"name": "Farah Siddiqui", "company": "Meridian and Rowe", "relation": "poster", "role": "Partner, Technology Strategy", "channel": "LinkedIn", "context": "you posted the Associate, Technology Strategy opening"},
+  {"name": "Arjun Bhatt", "company": "Gridharbor Energy", "relation": "former_colleague", "role": "Senior Manager, Strategy", "channel": "Email", "context": "we worked together at Fernhill Advisory"}
+]

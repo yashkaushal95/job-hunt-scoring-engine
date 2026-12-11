@@ -1,0 +1,314 @@
+{
+  "id": "berlin-product",
+  "name": "Berlin: climate product and investing",
+  "description": "Example persona. A German citizen in Berlin with product analytics experience, looking for product, commercial and climate investing roles. Works in German and English.",
+  "passport_country": "Germany",
+  "current_location": "Berlin, Germany",
+  "experience": {
+    "years": 5,
+    "stretch_up_years": 2,
+    "junior_gap_years": 2,
+    "too_junior_gap_years": 4
+  },
+  "known_languages": [
+    {
+      "language": "German",
+      "level": "Native",
+      "work_proficiency": true
+    },
+    {
+      "language": "English",
+      "level": "Fluent",
+      "work_proficiency": true
+    },
+    {
+      "language": "French",
+      "level": "Basic",
+      "work_proficiency": false
+    }
+  ],
+  "preferred_locations": [
+    "Berlin",
+    "Germany",
+    "Remote"
+  ],
+  "acceptable_locations": [
+    "Munich",
+    "Hamburg",
+    "Amsterdam",
+    "Netherlands",
+    "Paris",
+    "France",
+    "London"
+  ],
+  "avoid_locations": [],
+  "target_tracks": [
+    "Product / Commercial Analytics",
+    "Climate VC / Investment",
+    "Climate Startup Strategy / BizOps"
+  ],
+  "primary_tracks": [
+    "Product / Commercial Analytics",
+    "Climate VC / Investment"
+  ],
+  "preferred_functions": [
+    "product",
+    "analytics",
+    "investment",
+    "commercial strategy"
+  ],
+  "adjacent_functions": [
+    "strategy",
+    "operations",
+    "partnerships",
+    "chief of staff"
+  ],
+  "excluded_functions": [
+    "sales",
+    "business development representative",
+    "legal",
+    "accountant",
+    "executive assistant",
+    "recruiter",
+    "customer success"
+  ],
+  "preferred_sectors": [
+    "climate",
+    "climate tech",
+    "carbon",
+    "mrv",
+    "energy transition",
+    "renewable",
+    "grid",
+    "storage",
+    "mobility"
+  ],
+  "excluded_sectors": [],
+  "target_company_types": [
+    "Startup",
+    "VC Fund"
+  ],
+  "immigration_rules": {
+    "no_penalty_countries": [
+      "Germany",
+      "France",
+      "Netherlands",
+      "Europe",
+      "Denmark",
+      "Spain",
+      "Poland"
+    ],
+    "no_penalty_score": 8,
+    "remote_from_current_location_allowed": true,
+    "remote_favorable_locations": [
+      "Remote",
+      "Europe",
+      "Germany"
+    ],
+    "avoid_onsite_countries": [
+      "US"
+    ],
+    "country_rules": [
+      {
+        "name": "United States",
+        "match": [
+          "united states",
+          "usa",
+          "us",
+          "san francisco",
+          "new york",
+          "denver"
+        ],
+        "add_office_flag": true,
+        "outcome": {
+          "indicator": "Red",
+          "score": -25,
+          "reason": "US role. Needs US work authorization and employer sponsorship.",
+          "flags": [
+            "us_work_authorization_risk"
+          ]
+        },
+        "if_remote": {
+          "indicator": "Amber-Red",
+          "score": -18,
+          "reason": "US remote role. Employment usually needs US work authorization.",
+          "flags": [
+            "us_work_authorization_risk"
+          ]
+        }
+      },
+      {
+        "name": "United Kingdom",
+        "match": [
+          "united kingdom",
+          "uk",
+          "london",
+          "england",
+          "scotland"
+        ],
+        "outcome": {
+          "indicator": "Amber",
+          "score": -3,
+          "reason": "UK role. Needs a UK work visa and employer sponsorship unless the candidate already holds UK status.",
+          "flags": [
+            "uk_sponsorship_uncertain"
+          ]
+        }
+      },
+      {
+        "name": "India",
+        "match": [
+          "india",
+          "delhi",
+          "gurugram",
+          "mumbai",
+          "bengaluru",
+          "bangalore",
+          "hyderabad"
+        ],
+        "outcome": {
+          "indicator": "Amber-Red",
+          "score": -15,
+          "reason": "India role. Needs an Indian employment visa and a move outside this profile's plan.",
+          "flags": [
+            "sponsorship_uncertain"
+          ]
+        }
+      },
+      {
+        "name": "Gulf",
+        "match": [
+          "uae",
+          "dubai",
+          "abu dhabi",
+          "saudi arabia",
+          "riyadh",
+          "qatar",
+          "doha"
+        ],
+        "outcome": {
+          "indicator": "Amber-Green",
+          "score": 2,
+          "reason": "Gulf role. Employer-sponsored work permits are common but need confirmation.",
+          "flags": [
+            "sponsorship_uncertain"
+          ]
+        }
+      },
+      {
+        "name": "Indonesia",
+        "match": [
+          "indonesia",
+          "jakarta"
+        ],
+        "outcome": {
+          "indicator": "Amber-Red",
+          "score": -15,
+          "reason": "Indonesia role. Local sponsorship feasibility is unclear.",
+          "flags": [
+            "local_sponsorship_uncertain"
+          ]
+        }
+      },
+      {
+        "name": "Remote, location not stated",
+        "match": [
+          "remote"
+        ],
+        "outcome": {
+          "indicator": "Unknown",
+          "score": -3,
+          "reason": "Remote role. Eligible work location is not explicit.",
+          "flags": [
+            "remote_eligibility_unknown"
+          ]
+        }
+      }
+    ]
+  },
+  "scoring_weights": {
+    "primary_track_bonus": 24,
+    "secondary_track_bonus": 16,
+    "target_function_bonus": 25,
+    "adjacent_function_bonus": 12,
+    "preferred_function_bonus": 4,
+    "excluded_function_penalty": -30,
+    "preferred_sector_bonus": 12,
+    "preferred_location_bonus": 6,
+    "acceptable_location_bonus": 4,
+    "target_company_type_bonus": 5,
+    "high_priority_source_bonus": 4,
+    "english_friendly_bonus": 4,
+    "hard_language_penalty": -25,
+    "avoid_location_penalty": -12
+  },
+  "secondary_sectors": [
+    "ai",
+    "data",
+    "analytics",
+    "software",
+    "saas",
+    "fintech"
+  ],
+  "pay": {
+    "currency": "EUR",
+    "period": "year",
+    "walk_away": 65000,
+    "target": 80000,
+    "note": "Example figures for this persona."
+  },
+  "permits": [
+    {
+      "name": "United Kingdom",
+      "match": [
+        "united kingdom",
+        "uk",
+        "london"
+      ],
+      "route": "skilled worker visa",
+      "salary_floor": 40000,
+      "currency": "GBP",
+      "period": "year",
+      "sponsor_list_required": true,
+      "note": "Example value, not the current threshold. Look it up on the official site and record the date you checked in verified_on."
+    },
+    {
+      "name": "United States",
+      "match": [
+        "united states",
+        "usa",
+        "us",
+        "san francisco",
+        "new york"
+      ],
+      "route": "employer-sponsored work visa",
+      "note": "Needs employer sponsorship; treat it as a long shot unless the posting says it sponsors."
+    },
+    {
+      "name": "India",
+      "match": [
+        "india",
+        "delhi",
+        "new delhi",
+        "gurugram",
+        "mumbai",
+        "bengaluru"
+      ],
+      "route": "employment visa",
+      "note": "Check the visa's salary and employer conditions on the official site before applying."
+    }
+  ],
+  "outreach": {
+    "first_name": "Lena",
+    "full_name": "Lena Hoffmann",
+    "blurb": "Lena Hoffmann: five years in product analytics at a mobility startup in Berlin. Looking at product and commercial roles in climate tech.",
+    "proof_point": "I built the metrics behind our fleet product's pricing changes"
+  },
+  "preferred_stages": [
+    "seed",
+    "series a",
+    "series b"
+  ],
+  "avoid_stages": [],
+  "avoid_company_types": []
+}

@@ -1,0 +1,194 @@
+{
+  "id": "company-watch",
+  "name": "Watch list: funded companies worth approaching before a role is posted",
+  "description": "Scores recently funded companies out of 100: likely role fit 25, ability to pay 15, technology at the core 15, sector 10, funding freshness 10, location 10, a relevant role already posted 10, warm path 5. Sectors, cities, roles and exclusions come from your profile (any_from_profile), so the same file works for any search. Companies at 55 or more go on the watch list; approach them through a founder or a warm contact, asking for views.",
+  "text_fields": [
+    "name",
+    "one_liner",
+    "sector",
+    "hiring_notes",
+    "city"
+  ],
+  "criteria": [
+    {
+      "id": "role_fit",
+      "label": "Hiring momentum (expansion, launches, new teams)",
+      "fields": [
+        "hiring_notes",
+        "one_liner"
+      ],
+      "any": [
+        "expanding",
+        "expansion",
+        "new cities",
+        "new markets",
+        "launching",
+        "partnerships",
+        "operations team",
+        "strategy and operations",
+        "chief of staff",
+        "founder's office",
+        "new team",
+        "hiring"
+      ],
+      "points": 25
+    },
+    {
+      "id": "tech_depth",
+      "label": "Technology at the core of the product",
+      "fields": [
+        "one_liner",
+        "sector"
+      ],
+      "any": [
+        "ai",
+        "machine learning",
+        "data",
+        "analytics",
+        "software",
+        "platform",
+        "satellite",
+        "sensors"
+      ],
+      "points": 15
+    },
+    {
+      "id": "sector",
+      "label": "A sector from your profile",
+      "fields": [
+        "name",
+        "sector",
+        "one_liner"
+      ],
+      "any_from_profile": [
+        "preferred_sectors"
+      ],
+      "points": 10
+    },
+    {
+      "id": "role_posted",
+      "label": "A role in your functions is already posted",
+      "fields": [
+        "roles_posted"
+      ],
+      "any_from_profile": [
+        "preferred_functions",
+        "adjacent_functions"
+      ],
+      "points": 10
+    },
+    {
+      "id": "home_city",
+      "label": "One of your preferred locations",
+      "fields": [
+        "city"
+      ],
+      "any_from_profile": [
+        "preferred_locations"
+      ],
+      "points": 10
+    },
+    {
+      "id": "second_city",
+      "label": "One of your acceptable locations",
+      "fields": [
+        "city"
+      ],
+      "any_from_profile": [
+        "acceptable_locations"
+      ],
+      "points": 7
+    },
+    {
+      "id": "warm_path",
+      "label": "Someone you know there",
+      "fields": [
+        "warm_path"
+      ],
+      "any": [
+        "referrer",
+        "poster",
+        "hiring team",
+        "former colleague",
+        "alum",
+        "friend"
+      ],
+      "points": 5
+    },
+    {
+      "id": "excluded_sector",
+      "label": "A sector you rule out",
+      "fields": [
+        "sector",
+        "one_liner"
+      ],
+      "any_from_profile": [
+        "excluded_sectors"
+      ],
+      "exclude": true
+    },
+    {
+      "id": "avoided_stage",
+      "label": "A stage you rule out",
+      "fields": [
+        "round"
+      ],
+      "any_from_profile": [
+        "avoid_stages"
+      ],
+      "exclude": true
+    }
+  ],
+  "bands": [
+    {
+      "id": "ability_to_pay",
+      "label": "Ability to pay (round size, US$ million)",
+      "field": "round_musd",
+      "ranges": [
+        {
+          "min": 20,
+          "points": 15,
+          "note": "US$20M or more"
+        },
+        {
+          "min": 5,
+          "max": 20,
+          "points": 10,
+          "note": "US$5M to 20M"
+        },
+        {
+          "max": 5,
+          "points": 3,
+          "note": "under US$5M"
+        }
+      ]
+    },
+    {
+      "id": "freshness",
+      "label": "Funding freshness",
+      "field": "days_since_funding",
+      "ranges": [
+        {
+          "max": 31,
+          "points": 10,
+          "note": "within a month"
+        },
+        {
+          "min": 31,
+          "max": 91,
+          "points": 6,
+          "note": "one to three months"
+        },
+        {
+          "min": 91,
+          "points": 2,
+          "note": "older"
+        }
+      ]
+    }
+  ],
+  "routing": {
+    "advance_at": 55,
+    "review_at": 45
+  }
+}

@@ -1,0 +1,545 @@
+{
+  "id": "climate-strategy",
+  "name": "Climate, strategy and product",
+  "description": "The vocabulary the original search used: strategy, consulting, business operations, climate investing and product roles, mostly in climate and energy. Copy this file and edit it to describe your own search.",
+  "keywords": [
+    "climate tech",
+    "energy transition",
+    "decarbonisation",
+    "decarbonization",
+    "carbon",
+    "mrv",
+    "grid",
+    "mobility",
+    "circular economy",
+    "nature",
+    "geospatial",
+    "adaptation",
+    "climate risk",
+    "infrastructure",
+    "sustainable finance",
+    "impact investing",
+    "venture capital",
+    "investment analyst",
+    "investment associate",
+    "due diligence",
+    "market mapping",
+    "investment memo",
+    "thesis",
+    "sourcing",
+    "portfolio",
+    "fund",
+    "strategy",
+    "business operations",
+    "founder's office",
+    "founders office",
+    "chief of staff",
+    "gtm",
+    "market expansion",
+    "partnerships",
+    "business development",
+    "product strategy",
+    "commercial analytics",
+    "data strategy",
+    "data governance",
+    "analytics",
+    "cybersecurity",
+    "iam",
+    "digital transformation",
+    "automation",
+    "cloud",
+    "risk"
+  ],
+  "functions": {
+    "about": "Rules are checked in order; the first rule whose conditions all hold names the job's function. Each function then gets a role: target, adjacent, monitor (never above monitor) or ignore.",
+    "rules": [
+      {
+        "function": "target_function",
+        "any_of": [
+          {
+            "title": [
+              "founders office",
+              "founder s office",
+              "chief of staff"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "executive_assistant_admin",
+        "any_of": [
+          {
+            "title": [
+              "executive assistant",
+              "personal assistant",
+              "administrative assistant",
+              "office manager",
+              "team assistant"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "legal",
+        "any_of": [
+          {
+            "title": [
+              "legal",
+              "lawyer",
+              "counsel",
+              "paralegal",
+              "policy intern",
+              "legal internship"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "recruiting_hr",
+        "any_of": [
+          {
+            "title": [
+              "recruiter",
+              "talent acquisition",
+              "people partner",
+              "hr ",
+              "human resources"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "customer_success",
+        "any_of": [
+          {
+            "title": [
+              "customer success",
+              "customer support",
+              "client success",
+              "support manager"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "sales_development",
+        "any_of": [
+          {
+            "title": [
+              "sdr",
+              "bdr",
+              "account executive",
+              "sales development",
+              "business development representative"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "sales_or_revenue",
+        "any_of": [
+          {
+            "title": [
+              "sales",
+              "sdr",
+              "bdr",
+              "account executive",
+              "account manager",
+              "key account",
+              "revenue operations",
+              "revops",
+              "business development representative"
+            ]
+          },
+          {
+            "title": [
+              "partnership",
+              "partner",
+              "business development"
+            ],
+            "text": [
+              "quota",
+              "pipeline",
+              "revenue",
+              "sales target",
+              "partner sourced revenue",
+              "bookings"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "pure_engineering",
+        "any_of": [
+          {
+            "title": [
+              "software engineer",
+              "fullstack engineer",
+              "full stack engineer",
+              "backend engineer",
+              "frontend engineer",
+              "devops",
+              "site reliability engineer"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "deep_science",
+        "any_of": [
+          {
+            "title": [
+              "research scientist",
+              "scientist",
+              "lab",
+              "phd",
+              "doctoral",
+              "postdoc"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "finance_admin",
+        "any_of": [
+          {
+            "title": [
+              "accounts payable",
+              "payroll",
+              "accountant",
+              "controller",
+              "finance administrator"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "field_operations",
+        "any_of": [
+          {
+            "title": [
+              "field operations",
+              "installer",
+              "site technician",
+              "warehouse",
+              "driver"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "target_function",
+        "any_of": [
+          {
+            "title": [
+              "consultant",
+              "strategy",
+              "associate",
+              "analyst",
+              "project manager",
+              "carbon analyst",
+              "transformation consultant",
+              "investment",
+              "advisory",
+              "power market",
+              "engagement manager"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "adjacent_function",
+        "any_of": [
+          {
+            "title": [
+              "operations",
+              "product",
+              "analytics",
+              "partnerships",
+              "market expansion",
+              "commercial strategy",
+              "program manager",
+              "programme manager"
+            ]
+          }
+        ]
+      }
+    ],
+    "fallback": "irrelevant_other",
+    "roles": {
+      "target_function": "target",
+      "adjacent_function": "adjacent",
+      "sales_or_revenue": "monitor",
+      "customer_success": "monitor",
+      "pure_engineering": "monitor",
+      "deep_science": "monitor",
+      "sales_development": "ignore",
+      "legal": "ignore",
+      "executive_assistant_admin": "ignore",
+      "recruiting_hr": "ignore",
+      "finance_admin": "ignore",
+      "field_operations": "ignore",
+      "irrelevant_other": "ignore"
+    }
+  },
+  "tracks": {
+    "about": "Checked in order; the first track whose conditions hold is the job's track. Profiles name their target tracks from this list.",
+    "rules": [
+      {
+        "track": "Climate VC / Investment",
+        "any_of": [
+          {
+            "title": [
+              "investment analyst",
+              "investment associate",
+              "venture",
+              "vc",
+              "fund",
+              "platform"
+            ]
+          },
+          {
+            "company_types": [
+              "VC Fund"
+            ],
+            "title": [
+              "investment analyst",
+              "investment associate",
+              "venture capital",
+              "climate vc",
+              " vc ",
+              "investment fund",
+              "fund investment",
+              "deal screening",
+              "due diligence",
+              "investment memo",
+              "investment committee",
+              "investment thesis",
+              "thesis development",
+              "market mapping for investing",
+              "sourcing deals",
+              "deal sourcing",
+              "portfolio support"
+            ]
+          },
+          {
+            "company_types": [
+              "VC Fund"
+            ],
+            "text": [
+              "investment memo",
+              "deal screening",
+              "deal sourcing",
+              "investment committee",
+              "venture capital"
+            ]
+          }
+        ]
+      },
+      {
+        "track": "Climate Strategy / Consulting",
+        "any_of": [
+          {
+            "title": [
+              "consultant",
+              "strategy consultant",
+              "climate consultant",
+              "sustainability consultant",
+              "project manager",
+              "system change",
+              "decarbonisation advisory",
+              "decarbonization advisory",
+              "energy transition advisory",
+              "circular economy",
+              "market design",
+              "capital mobilisation",
+              "capital mobilization",
+              "carbon analyst",
+              "sustainability strategy",
+              "climate strategy",
+              "transformation consultant",
+              "advisory"
+            ]
+          },
+          {
+            "text": [
+              "consultant",
+              "strategy consultant",
+              "climate consultant",
+              "sustainability consultant",
+              "project manager",
+              "system change",
+              "decarbonisation advisory",
+              "decarbonization advisory",
+              "energy transition advisory",
+              "circular economy",
+              "market design",
+              "capital mobilisation",
+              "capital mobilization",
+              "carbon analyst",
+              "sustainability strategy",
+              "climate strategy",
+              "transformation consultant",
+              "advisory"
+            ]
+          },
+          {
+            "company_types": [
+              "Consultancy"
+            ],
+            "function_roles": [
+              "target"
+            ]
+          }
+        ]
+      },
+      {
+        "track": "Climate Startup Strategy / BizOps",
+        "any_of": [
+          {
+            "title": [
+              "strategy and operations",
+              "business operations",
+              "founders office",
+              "founder s office",
+              "chief of staff",
+              "market expansion",
+              "gtm strategy",
+              "go to market strategy",
+              "product strategy",
+              "commercial strategy",
+              "strategic partnerships",
+              "business strategy",
+              "corporate strategy"
+            ]
+          },
+          {
+            "text": [
+              "strategy and operations",
+              "business operations",
+              "founders office",
+              "founder s office",
+              "chief of staff",
+              "market expansion",
+              "gtm strategy",
+              "go to market strategy",
+              "product strategy",
+              "commercial strategy",
+              "strategic partnerships",
+              "business strategy",
+              "corporate strategy"
+            ]
+          }
+        ]
+      },
+      {
+        "track": "Product / Commercial Analytics",
+        "any_of": [
+          {
+            "title": [
+              "commercial analytics",
+              "product analytics",
+              "product strategy",
+              "data insights",
+              "business analyst",
+              "marketplace strategy",
+              "analytics manager",
+              "data analyst",
+              "product manager",
+              "product operations"
+            ]
+          },
+          {
+            "text": [
+              "commercial analytics",
+              "product analytics",
+              "product strategy",
+              "data insights",
+              "business analyst",
+              "marketplace strategy",
+              "analytics manager",
+              "data analyst",
+              "product manager",
+              "product operations"
+            ]
+          }
+        ]
+      },
+      {
+        "track": "Tech/Cyber/Data Consulting",
+        "any_of": [
+          {
+            "title": [
+              "cybersecurity",
+              "iam",
+              "data governance",
+              "digital transformation",
+              "technology risk",
+              "cloud strategy",
+              "data strategy"
+            ]
+          },
+          {
+            "text": [
+              "cybersecurity",
+              "iam",
+              "data governance",
+              "digital transformation",
+              "technology risk",
+              "cloud strategy",
+              "data strategy"
+            ]
+          }
+        ]
+      },
+      {
+        "track": "Infrastructure / Sustainable Finance",
+        "any_of": [
+          {
+            "text": [
+              "infrastructure",
+              "sustainable finance",
+              "project finance"
+            ]
+          }
+        ]
+      },
+      {
+        "track": "DFI / Impact / Climate Finance",
+        "any_of": [
+          {
+            "text": [
+              "development finance",
+              "dfi",
+              "impact investing",
+              "climate finance"
+            ]
+          }
+        ]
+      }
+    ],
+    "fallback": "Other"
+  },
+  "seniority": {
+    "about": "Used when a posting states no years of experience. Years are compared with experience.years in the profile.",
+    "senior_titles": [
+      "lead",
+      "senior manager",
+      "manager"
+    ],
+    "junior_titles": [
+      "associate",
+      "analyst",
+      "consultant",
+      "project manager"
+    ],
+    "specialist_functions": [
+      "deep_science"
+    ],
+    "specialist_text": [
+      "phd",
+      "doctoral",
+      "postdoc"
+    ]
+  }
+}

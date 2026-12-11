@@ -1,0 +1,265 @@
+{
+  "id": "software-engineering",
+  "name": "Backend and data engineering",
+  "description": "An example search for an engineer: backend and platform roles are the target, data and reliability roles are worth a look, and business, sales and support roles are set aside. Copy and edit it, or start from any file in searches/.",
+  "keywords": [
+    "backend",
+    "api",
+    "apis",
+    "distributed systems",
+    "microservices",
+    "payments",
+    "ledger",
+    "kafka",
+    "postgres",
+    "golang",
+    "java",
+    "kotlin",
+    "typescript",
+    "kubernetes",
+    "aws",
+    "gcp",
+    "event driven",
+    "reliability",
+    "scalability"
+  ],
+  "functions": {
+    "about": "Rules are checked in order; the first rule whose conditions all hold names the job's function. Each function then gets a role: target, adjacent, monitor (never above monitor) or ignore.",
+    "rules": [
+      {
+        "function": "engineering_management",
+        "any_of": [
+          {
+            "title": [
+              "engineering manager",
+              "head of engineering",
+              "director of engineering",
+              "vp engineering"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "frontend_engineering",
+        "any_of": [
+          {
+            "title": [
+              "frontend",
+              "front end",
+              "ios",
+              "android",
+              "mobile engineer"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "data_science",
+        "any_of": [
+          {
+            "title": [
+              "data scientist",
+              "machine learning",
+              "ml engineer",
+              "research scientist"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "data_engineering",
+        "any_of": [
+          {
+            "title": [
+              "data engineer",
+              "analytics engineer",
+              "data platform"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "reliability_engineering",
+        "any_of": [
+          {
+            "title": [
+              "site reliability",
+              "sre",
+              "devops",
+              "infrastructure engineer"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "backend_engineering",
+        "any_of": [
+          {
+            "title": [
+              "backend engineer",
+              "back end engineer",
+              "software engineer",
+              "software development engineer",
+              "platform engineer",
+              "staff engineer",
+              "principal engineer"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "product",
+        "any_of": [
+          {
+            "title": [
+              "product manager",
+              "product owner",
+              "product analyst",
+              "product operations"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "sales_and_support",
+        "any_of": [
+          {
+            "title": [
+              "sales",
+              "account executive",
+              "customer success",
+              "support",
+              "solutions consultant",
+              "pre sales",
+              "business development"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "business_roles",
+        "any_of": [
+          {
+            "title": [
+              "strategy",
+              "consultant",
+              "operations",
+              "chief of staff",
+              "founder s office",
+              "associate",
+              "analyst",
+              "investment",
+              "category manager",
+              "partnerships",
+              "program manager"
+            ]
+          }
+        ]
+      },
+      {
+        "function": "admin_legal_finance",
+        "any_of": [
+          {
+            "title": [
+              "legal",
+              "counsel",
+              "accountant",
+              "assistant",
+              "recruiter",
+              "human resources",
+              "supervisor"
+            ]
+          }
+        ]
+      }
+    ],
+    "fallback": "other",
+    "roles": {
+      "backend_engineering": "target",
+      "data_engineering": "adjacent",
+      "reliability_engineering": "adjacent",
+      "engineering_management": "monitor",
+      "frontend_engineering": "monitor",
+      "data_science": "monitor",
+      "product": "monitor",
+      "sales_and_support": "ignore",
+      "business_roles": "ignore",
+      "admin_legal_finance": "ignore",
+      "other": "ignore"
+    }
+  },
+  "tracks": {
+    "about": "Checked in order; the first track whose conditions hold is the job's track. Profiles name their target tracks from this list.",
+    "rules": [
+      {
+        "track": "Payments and fintech",
+        "any_of": [
+          {
+            "text": [
+              "payments",
+              "ledger",
+              "lending",
+              "credit",
+              "banking",
+              "upi",
+              "merchant"
+            ]
+          }
+        ]
+      },
+      {
+        "track": "Platform and infrastructure",
+        "any_of": [
+          {
+            "text": [
+              "kubernetes",
+              "infrastructure",
+              "platform",
+              "distributed systems",
+              "reliability",
+              "event driven"
+            ]
+          }
+        ]
+      },
+      {
+        "track": "Data platforms",
+        "any_of": [
+          {
+            "text": [
+              "data pipeline",
+              "pipelines",
+              "warehouse",
+              "kafka",
+              "spark",
+              "streaming"
+            ]
+          }
+        ]
+      }
+    ],
+    "fallback": "Other"
+  },
+  "seniority": {
+    "about": "Used when a posting states no years of experience. Years are compared with experience.years in the profile.",
+    "senior_titles": [
+      "staff",
+      "principal",
+      "lead"
+    ],
+    "junior_titles": [
+      "junior",
+      "graduate",
+      "entry level",
+      "sde 1",
+      "sde i"
+    ],
+    "specialist_functions": [
+      "data_science"
+    ],
+    "specialist_text": [
+      "phd",
+      "doctoral"
+    ]
+  }
+}

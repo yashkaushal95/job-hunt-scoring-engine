@@ -1,0 +1,29 @@
+{
+  "referral_hunt_days": 2,
+  "hm_note_after_days": 1,
+  "follow_up_after_days": 7,
+  "max_follow_ups": 2,
+  "reconcile_when_overdue_over": 15,
+  "daily_caps": {
+    "applications": 10,
+    "new_outreach": 5,
+    "follow_ups": 5
+  },
+  "contact_priority": [
+    "referrer",
+    "poster",
+    "hiring_team",
+    "former_colleague",
+    "alum",
+    "friend",
+    "second_degree",
+    "recruiter"
+  ],
+  "referral_ok_relations": [
+    "referrer",
+    "poster",
+    "hiring_team",
+    "former_colleague",
+    "friend"
+  ]
+}

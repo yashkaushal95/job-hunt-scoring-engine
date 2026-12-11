@@ -1,0 +1,77 @@
+{
+  "channels": {
+    "linkedin_note": {
+      "label": "LinkedIn connection note",
+      "max_chars": 300,
+      "note": "Some accounts get a shorter limit; set yours here."
+    },
+    "linkedin_message": {
+      "label": "LinkedIn message",
+      "max_words": 120
+    },
+    "email": {
+      "label": "email",
+      "max_words": 200
+    },
+    "chat": {
+      "label": "WhatsApp or text message",
+      "max_words": 150
+    }
+  },
+  "banned_phrases": [
+    "pick your brain",
+    "any opportunity",
+    "any opportunities",
+    "to whom it may concern",
+    "I am writing to express my interest",
+    "esteemed organisation",
+    "esteemed organization",
+    "results-driven",
+    "dynamic professional",
+    "passionate about",
+    "just checking in",
+    "just following up",
+    "did you see my"
+  ],
+  "first_note_job_words": [
+    "refer me",
+    "referral",
+    "job",
+    "jobs",
+    "vacancy",
+    "openings",
+    "hire me",
+    "my CV",
+    "my resume",
+    "attached"
+  ],
+  "templates": {
+    "connection_note": {
+      "label": "First note to someone at the company, about a specific role",
+      "channel": "linkedin_note",
+      "first_note": true,
+      "text": "Hi {{first_name}}, {{shared_context}}. I'm looking at the {{role}} role at {{company}}. {{proof_point}}. Open to 15 minutes?"
+    },
+    "views_ask": {
+      "label": "First note to an alum or team member, no role named",
+      "channel": "linkedin_note",
+      "first_note": true,
+      "text": "Hi {{first_name}}, {{shared_context}}. I'd value your view on how {{company}}'s team hires and what it values. Open to a 15-minute chat?"
+    },
+    "referral_ask": {
+      "label": "Referral or introduction ask to someone who knows you, with a note to forward",
+      "channel": "chat",
+      "text": "Hi {{first_name}}, hope you're well. I'm applying for the {{role}} role at {{company}} ({{link}}). If you know the team, would you be comfortable referring me, or pointing me to the right person? Here's a short note you can forward as is:\n\n{{blurb}}\n\nNo pressure at all if it's awkward. Thanks,\n{{my_first_name}}"
+    },
+    "hiring_manager_note": {
+      "label": "Note to the hiring manager or poster, after applying",
+      "channel": "linkedin_message",
+      "text": "Hi {{to_name}}, I applied for the {{role}} role at {{company}}. One thing my application doesn't say: {{new_point}}. {{proof_point}}. Happy to share more if it helps."
+    },
+    "follow_up": {
+      "label": "Follow-up that adds something new",
+      "channel": "linkedin_message",
+      "text": "Hi {{to_name}}, a quick addition to my {{role}} application: {{new_point}}. Happy to walk the team through it if useful."
+    }
+  }
+}
